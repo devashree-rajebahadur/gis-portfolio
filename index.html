@@ -21,6 +21,7 @@
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
     <a href="#experience">Experience</a>
+    <a href="#gallery">Gallery</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
@@ -60,8 +61,8 @@
         <p>I'm drawn to Earth observation and its use in environmental monitoring, water resources and ecosystem restoration. I also hold a Goethe-Zertifikat A2 and am continuing to learn German.</p> -->
         <dl class="facts">
           <div><dt>Focus</dt><dd>Remote sensing, terrain and watershed analysis</dd></div>
-          <div><dt>Tools</dt><dd>QGIS, ArcGIS Pro, GEE, Python</dd></div>
-          <div><dt>Languages</dt><dd>English, Hindi, German (A2)</dd></div>
+          <div><dt>Tools</dt><dd>QGIS, ArcGIS Pro, Python</dd></div>
+          <div><dt>Languages</dt><dd>English, Marathi, Hindi, German (A2)</dd></div>
         </dl>
       </div>
     </div>
@@ -77,7 +78,7 @@
       <ol class="timeline">
         <li>
           <span class="when">2026 – 2027</span>
-          <h3>Postgraduate Diploma in Geoinformatics</h3>
+          <h3>MSc Geoinformatics</h3>
           <p>Bharati Vidyapeeth Institute of Environment Education and Research, Pune</p>
           <p class="note">Coursework: Statistics, Fundamentals of Geospatial Science and Technology, Fundamentals of Remote Sensing, Image Interpretation &amp; Remote Sensing, Programming for Geospatial, Ecosystem Studies</p>
         </li>
@@ -86,7 +87,7 @@
           <h3>BSc Geology</h3>
           <p>Fergusson College, Pune</p>
           <p class="note">CGPA: 9.23</p>
-          <p class="note"> Relevant coursework: Geomorphology & remote sensing theory course, practical course covering interpretation of satellite and aerial imagery, environmental geology</p>
+          <p class="note"> Relevant coursework: Geomorphology & remote sensing theory course, practical course covering interpretation of satellite and aerial imagery, disaster management, environmental geology</p>
         </li>
       </ol>
     </div>
@@ -224,6 +225,26 @@
           Analysed hydrogeological and meteorological data, and studied local geology to support groundwater management measures.
         </li>
       </ol>
+    </div>
+  </section>
+
+    <!-- MAP GALLERY -->
+  <section class="section alt" id="gallery">
+    <div class="wrap">
+      <h2>Map gallery</h2>
+      <div class="gallery" id="gallery-box" tabindex="0" aria-label="Map gallery">
+        <button class="gal-btn" id="galPrev" aria-label="Previous map">&#8592;</button>
+        <div class="gal-stage" id="galStage">
+          <img src="uploads/map1.jpg" alt="Describe map 1" data-caption="Map 1 title: short description">
+          <img src="uploads/map2.jpg" alt="Describe map 2" data-caption="Map 2 title: short description">
+          <img src="uploads/map3.jpg" alt="Describe map 3" data-caption="Map 3 title: short description">
+        </div>
+        <button class="gal-btn" id="galNext" aria-label="Next map">&#8594;</button>
+      </div>
+      <div class="gal-info">
+        <p id="galCaption"></p>
+        <p id="galCount"></p>
+      </div>
     </div>
   </section>
 

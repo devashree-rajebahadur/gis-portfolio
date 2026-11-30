@@ -52,3 +52,39 @@ document.querySelectorAll('.project img, .portrait img, .figure img').forEach(im
     img.replaceWith(ph);
   });
 });
+
+// Map gallery
+(function () {
+  const slides = [...document.querySelectorAll('#galStage img')];
+  if (!slides.length) return;
+  const box = document.getElementById('gallery-box');
+  const caption = document.getElementById('galCaption');
+  const count = document.getElementById('galCount');
+  let i = 0;
+
+  function show(n) {
+    i = (n + slides.length) % slides.length;
+    slides.forEach((s, k) => s.classList.toggle('active', k === i));
+    caption.textContent = slides[i].dataset.caption || '';
+    count.textContent = (i + 1) + ' / ' + slides.length;
+  }
+
+  document.getElementById('galPrev').addEventListener('click', () => show(i - 1));
+  document.getElementById('galNext').addEventListener('click', () => show(i + 1));
+
+  // Keyboard arrows (click the gallery first)
+  box.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') show(i - 1);
+    if (e.key === 'ArrowRight') show(i + 1);
+  });
+
+  // Swipe on touch screens
+  let startX = 0;
+  box.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].clientX - startX;
+    if (Math.abs(dx) > 40) show(dx < 0 ? i + 1 : i - 1);
+  });
+
+  show(0);
+})();
