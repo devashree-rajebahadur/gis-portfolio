@@ -28,7 +28,7 @@
 
 <main>
   <!-- HERO -->
-  <section class="hero">
+  <section class="hero" id="about">
     <svg class="contours" id="contours" aria-hidden="true" preserveAspectRatio="xMidYMid slice"></svg>
     <div class="wrap hero-grid">
       <div class="hero-text">
@@ -37,9 +37,16 @@
         <p class="lead">I am a geoinformatics student, with a geology background, exploring
             GIS, remote sensing and spatial analysis to understand
             environmental and Earth system problems.</p>
+
+          <dl class="facts">
+          <div><dt>Focus</dt><dd>Remote sensing, terrain and watershed analysis</dd></div>
+          <div><dt>Tools</dt><dd>QGIS, ArcGIS Pro, Python</dd></div>
+          <div><dt>Languages</dt><dd>English, Marathi, Hindi, German</dd></div>
+        </dl>
+
         <div class="actions">
           <a class="btn primary" href="#projects">Projects</a>
-          <a class="btn" href="#contact">Get in touch</a>
+          <a class="btn" href="#contact">Contact</a>
         </div>
       </div>
       <figure class="portrait">
@@ -48,25 +55,6 @@
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <div class="wrap two-col">
-      <div>
-        <h2>About me</h2>
-       <!---- <p class="sub">From rocks in the field to pixels on screen.</p> -->
-      </div>
-      <div class="prose">
-        <!-- <p>I started in geology, mapping outcrops, sampling vegetation and building lithosections by hand. Geoinformatics is where those questions scale up: how does a landscape change over a decade, where does water go, what does a burn scar look like from orbit?</p>
-        <p>Through academic projects, fieldwork and internships I have worked with satellite imagery, digital elevation models and spatial databases. I'm building depth in <strong>QGIS</strong>, <strong>ArcGIS Pro</strong>, and <strong>Python</strong>.</p>
-        <p>I'm drawn to Earth observation and its use in environmental monitoring, water resources and ecosystem restoration. I also hold a Goethe-Zertifikat A2 and am continuing to learn German.</p> -->
-        <dl class="facts">
-          <div><dt>Focus</dt><dd>Remote sensing, terrain and watershed analysis</dd></div>
-          <div><dt>Tools</dt><dd>QGIS, ArcGIS Pro, Python</dd></div>
-          <div><dt>Languages</dt><dd>English, Marathi, Hindi, German</dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
 
   <!-- EDUCATION -->
   <section class="section alt" id="education">
@@ -92,7 +80,7 @@
       </ol>
     </div>
     <div class="wrap certs">
-      <h3>Courses and training</h3>
+      <h3>Certificates</h3>
       <ul>
         <li><strong>Research Methodology</strong> NPTEL, 2026 <!-- <a href="#">Certificate</a> --></li>
         <li><strong>Spatial Information Science</strong> NPTEL, 2025 </li>
@@ -115,7 +103,7 @@
         </div>
         <div class="skill">
           <h3>Remote sensing</h3>
-          <p>Satellite image interpretation, spectral indices, and image composites..</p>
+          <p>Satellite image interpretation, spectral indices, and image composites.</p>
           <ul class="tags"><li>Sentinel-2</li><li>Landsat-8</li><li>LISS-IV</li><li>Spectral indices</li></ul>
         </div>
         <div class="skill">
@@ -215,7 +203,7 @@
     <div class="wrap two-col">
       <div>
         <h2>Experience</h2>
-        <p class="sub">Internships and field research.</p>
+        <!-- <p class="sub">Internships and field research.</p> -->
       </div>
       <ol class="timeline">
         <li>
@@ -232,7 +220,7 @@
         </li>
         <li>
           <span class="when">Jan – Mar 2026</span>
-          <h3>Project student, Fergusson College, Pune </h3>h3><br> 
+          <h3>Project student, Fergusson College, Pune </h3><br> 
          <p> • Hydrogeological studies in Patharpur village, Amravati, Maharashtra <br>
           Analysed hydrogeological and meteorological data, and studied local geology to support groundwater management measures. </p>
         </li>
@@ -251,7 +239,7 @@
           <img src="pics/lulc.jpeg">
           <img src="pics/healthcareLayout.jpg">
           <img src="pics/liss_nashik.jpg">
-          
+
         </div>
         <button class="gal-btn" id="galNext" aria-label="Next map">&#8594;</button>
       </div>
