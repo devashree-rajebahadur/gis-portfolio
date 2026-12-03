@@ -173,3 +173,14 @@ footer { text-align: center; padding: 1.5rem; font-size: .9rem; color: var(--mut
   .gallery { gap: .5rem; }
   .gal-btn { width: 38px; height: 38px; font-size: 1.1rem; }
 }
+
+/* JUSTIFIED TEXT */
+@media (min-width: 801px) {
+  p, .facts dd, .timeline li, .certs li, .skill p { text-align: justify; hyphens: auto; }
+}
+/* keep short labels, captions and centered items as they are */
+.kicker, .when, .type, .note, .contact p, .gal-info p, figcaption, footer p, .meta {
+  text-align: left;
+  hyphens: manual;
+}
+.contact p, .gal-info p, footer p { text-align: center; }
